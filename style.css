@@ -1,0 +1,109 @@
+h1
+{
+    color:blue;
+}
+
+:root
+{
+    --main-color:skyblue;
+}
+p
+{
+    color:var(--main-color);
+    text-transform: capitalize;
+   
+}
+
+#main-heading
+{
+    font-size: 10px;
+}
+h1 h2 h3 h4{
+    font-family:Roboto;
+    text-align: center;
+}
+*{
+    margin:0;
+}
+
+a[target="_blank"]
+{
+color:brown;
+}
+div span
+{
+ color:navy;
+}
+div >p
+{
+    color:green;
+}
+h2 +p{
+    color:greenyellow;
+}
+.click:hover
+{
+    color: red;
+}
+.click:focus{
+    size: 10px;
+    transform: scale(1.2);
+}
+tr:nth-child(even)
+{
+    color:yellow;
+}
+tr:nth-child(odd)
+{
+    color:green;
+}
+
+section::before
+{
+    content:'"';
+}
+section::after
+{
+    content:'"';
+}
+h3::first-line
+{
+    color:blueviolet;
+}
+ul{
+    text-decoration: line-through;
+}
+li::before
+{
+    content:'*';
+}
+.box1
+{
+    height:200px;
+    width:200px;
+    background-color: brown;
+}
+.box2
+{
+    height:50%;
+    width:50%;
+    background-color: green;
+}
+.box3
+{
+    width:10em;
+    height:10em;
+    background-color: rgb(48, 27, 105);
+
+}
+
+.full
+{
+    vh:100;
+    vw:100;
+    background-color: aqua;
+}
+h2
+{
+    text-align:center;
+}

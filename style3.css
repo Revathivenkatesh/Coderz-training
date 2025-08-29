@@ -1,0 +1,52 @@
+.container
+{
+    height:300px;
+    width:100%;
+    background-image: url("redleaves.png");
+    text-align:center;
+    color:white;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.box1
+{
+    height:150px;
+    width:250px;
+    text-align: center;
+    margin-top:90px;
+    padding-top: 5px;
+    border:2px solid whitesmoke;
+}
+.box1:hover{
+    transform: scale(1.2);
+}
+.box2
+{
+    height:150px;
+    width:250px;
+    text-align: center;
+    margin-top:90px;
+    padding-top: 5px;
+    
+    border:2px solid whitesmoke;
+}
+.second
+{
+    display:flex;
+    flex:1;
+    gap:20px;
+    align-items: center;
+    justify-content: center;
+}
+.box2:hover{
+    transform:scale(1.2);
+}
+.foot
+{
+    text-align: center;
+    background-color: black;
+    color:white;
+    margin-top:50px;
+}
